@@ -1,6 +1,6 @@
 import { Component, Input } from '@angular/core';
 import { Product } from '../../model/products';
-import { ApiCallService } from '../../services/api-call';
+import { ApiCallService } from '../../services/api-call-service';
 import { Products } from '../../model/products';
 
 @Component({
